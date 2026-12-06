@@ -1,0 +1,43 @@
+{
+  "id": "20261207-breakfast-bread",
+  "network": "threads",
+  "account": "konbinisensei",
+  "brandId": 8610963,
+  "publishAt": "2026-12-07T20:30:00+09:00",
+  "text": "First morning in Japan, picking up a plain bread roll? Turn it over and look for 原材料名 (ingredients). ラード means lard. 牛脂 means beef tallow. If either is listed and you eat vegan, choose another roll. Even if neither appears, read the rest and ask about anything unclear. Save these two words for your next breakfast stop. Illustrative scene and practice label.",
+  "textSha256": "410c4ac4245e3444a5a85b05dc09b18d6321e72fe4e9a334fc7aa57b6d2a0846",
+  "costJPY": 0,
+  "media": [
+    {
+      "file": "media/breakfast-v1/01.jpg",
+      "sha256": "9ed949363d28df3fd75cea4bde4ab279a578b24347fa6b1515fcf9eff2ad540e",
+      "alt": "A traveller holds a packaged bread roll at a Japanese convenience store. The cover asks what to check before breakfast."
+    },
+    {
+      "file": "media/breakfast-v1/02.jpg",
+      "sha256": "2e708a8387d1b33596f95cf90e99b1ea04749098b258db7940ac49b9d0ba44ce",
+      "alt": "A plain roll is shown from the front. Similar-looking rolls may contain different ingredients."
+    },
+    {
+      "file": "media/breakfast-v1/03.jpg",
+      "sha256": "c13fca1518353cddcfae8e14898fcd90ad967283d4cd14a06218036e0f9a33b6",
+      "alt": "Practice ingredient excerpt under 原材料名: wheat flour, sugar, lard and salt. Read the current pack."
+    },
+    {
+      "file": "media/breakfast-v1/04.jpg",
+      "sha256": "f8adb076c2bc91ebc510de7037578c9c777d6ee7991294160c57a923ccd0ad0c",
+      "alt": "Two Japanese terms for animal fats: ラード means lard and 牛脂 means beef tallow."
+    },
+    {
+      "file": "media/breakfast-v1/05.jpg",
+      "sha256": "7807229f38a4bf24ea291d23e2ecaf753edeee800f6b30fe262ce8ad9fd84814",
+      "alt": "For a vegan diet, choose another roll if either fat is listed. Their absence alone does not establish that the roll is vegan."
+    },
+    {
+      "file": "media/breakfast-v1/06.jpg",
+      "sha256": "ebe174adcb53d198eafa08c5f61643f77bd188d54e97d8fabb681b557907d25c",
+      "alt": "Your next breakfast stop: turn the pack over, read the whole list and ask if a source is unclear. Save the two words."
+    }
+  ],
+  "source": "business-hq docs/operations/konbini/breakfast-v1/post.json（KS-W49-BREAKFAST-THREADS-NOSHOP-v1）。本文と画像6枚・alt・SHAは元のまま"
+}
