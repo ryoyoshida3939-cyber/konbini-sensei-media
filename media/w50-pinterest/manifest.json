@@ -1,0 +1,60 @@
+{
+  "version": "KS-W50-PINTEREST-v1",
+  "pins": [
+    {
+      "id": "milk-powder",
+      "filename": "images/milk-powder.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 112959,
+      "sha256": "126c3a01fd45759f2f9d82b66b4a726d790e10e4232d7b2cf23b8f3249075a65",
+      "titleSha256": "6ff28cd2ebf329d93fb18ef90da00e783bb179b5c484a7ffe94a7534fb2219fe",
+      "descriptionSha256": "192afbc989721118c72acbb8e59ab9a0ffeb97c3534c706a1f7e1db464b71741",
+      "altSha256": "0e71b923adffb729c07dd6d3f222d079e3721cb367cc698d27cc127d3896b5bc"
+    },
+    {
+      "id": "halal-sauce",
+      "filename": "images/halal-sauce.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 116484,
+      "sha256": "31b97465883897087c3b72ffd2532aabf887f0485c59e236d49f9dc2f39e102f",
+      "titleSha256": "3bf120aad9d61663aea9f7f63f7bc2660251ebd805c74fe2f11658171683f974",
+      "descriptionSha256": "84d003172811115eb33517bcc54ab1d304832509fd8b9da5b9dc2f1284b1610e",
+      "altSha256": "d27f3a759991d05ba746175ef8bd6eddc6ccbb46c29bf0163061dcaeafed4520"
+    },
+    {
+      "id": "per-pack",
+      "filename": "images/per-pack.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 110116,
+      "sha256": "f6f2949ec5d11d87668344a3180e04e7e4f38734dd997f3fe5bf653fd18fcbaf",
+      "titleSha256": "1f7c2d9817e14fafd68690fd02235a931fef3c2f5b18609fe017f35e98570e1b",
+      "descriptionSha256": "a3824b29fe213811f0e1e6f9ba5963b8acf26b93dd264420a38dabe11aaaeef0",
+      "altSha256": "8ba47124bba8f31ea1efffb7561c880d9698d952e8edec9b33343c4b9f535f74"
+    },
+    {
+      "id": "gf-fryer",
+      "filename": "images/gf-fryer.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 126094,
+      "sha256": "1b3e60ce9a473157c09a10013e6842c7f6410999ee5041a906e9ce99fd59eb7e",
+      "titleSha256": "2a2a7ba16118b18d372f95deca7fd48cda7168e224b30436af559aeede12ad7c",
+      "descriptionSha256": "ea99eba2a3f6c173bcf734dd2163806e27797d7a2d77d51b21c9b5a07fe6f0b1",
+      "altSha256": "ae27690d634270c58167db8f3f7e150c1b23f029b2d25e120161cd4f3a1a1fdd"
+    },
+    {
+      "id": "ishiru",
+      "filename": "images/ishiru.png",
+      "width": 1000,
+      "height": 1500,
+      "bytes": 119536,
+      "sha256": "d9be283c74a955b86dfdb3d42d16bb98a606c3e2fdc2dfbd47a36394856ca438",
+      "titleSha256": "4215d2495bb975305915ca271a7b30be6b893e6a6412eb36445b0838fae61a1f",
+      "descriptionSha256": "1216a12683662a7beb3575776b78bc86c9168ecb7b6969e63eff8e7af1d70687",
+      "altSha256": "7f6aa88d4aa05845d71c12719d60e873b72ac0de7aefdf8a96f2996143929eba"
+    }
+  ]
+}

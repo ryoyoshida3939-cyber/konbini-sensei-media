@@ -1,0 +1,168 @@
+{
+  "version": "KS-W50-PINTEREST-v1",
+  "review_week": "2026-12-08",
+  "publish_authorization": null,
+  "account_id": null,
+  "board_id": null,
+  "destination_url": null,
+  "scheduled_for": null,
+  "threads_source_package_sha256": "a2c0f458bbc7400db39163eec69a3613192dd34ea8f59e7ece45ad666c095d47",
+  "sources": {
+    "halal": {
+      "title": "Muslim Travelers in Japan",
+      "publisher": "Japan National Tourism Organization",
+      "url": "https://www.japan.travel/en/guide/muslim-travelers/",
+      "scope": "Dish-specific preparation can vary. An establishment's description alone cannot establish the scope of halal accreditation.",
+      "accessed": "2026-12-04"
+    },
+    "gf": {
+      "title": "Eating, Diet, & Nutrition for Celiac Disease",
+      "publisher": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition",
+      "scope": "Gluten occurs in wheat, rye and barley. Separate ingredients from cross-contact during preparation.",
+      "accessed": "2026-12-04"
+    },
+    "oil": {
+      "title": "Avoid Gluten Free Cross Contamination at Home",
+      "publisher": "Coeliac UK",
+      "url": "https://www.coeliac.org.uk/living-with-coeliac-disease/food-and-drink/cooking-at-home/cross-contamination/",
+      "scope": "Guidance to use clean oil or a separate fryer. No inference about a specific shop's fryer.",
+      "accessed": "2026-12-04"
+    },
+    "milk": {
+      "publisher": "Japan Dairy Industry Association",
+      "title": "脱脂粉乳とはどのようなものですか？",
+      "url": "https://nyukyou.jp/dairyqa/2107_004_362/",
+      "accessed": "2026-12-04",
+      "scope": "Skimmed milk powder is made from milk. The invented snack is not a current SKU."
+    },
+    "ishiru": {
+      "publisher": "MAFF Japan",
+      "title": "いしり、いしる｜にっぽん伝統食図鑑",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/isiri_isiru.html",
+      "accessed": "2026-12-04",
+      "scope": "Noto's traditional seafood seasoning may use squid or fish. No blanket assertion about modified or imitation formulations."
+    },
+    "unit": {
+      "publisher": "Consumer Affairs Agency, Japan",
+      "title": "早わかり食品表示ガイド 令和8年10月版 p.14",
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/information/pamphlets/assets/food_labeling_cms201_261030_02.pdf#page=14",
+      "accessed": "2026-12-04",
+      "scope": "Nutrition information may be expressed per 100 g, 100 ml, serving or package. Numerical example is invented arithmetic."
+    }
+  },
+  "spec": "https://help.pinterest.com/en/article/review-pin-specs",
+  "pins": [
+    {
+      "id": "milk-powder",
+      "source_item": "ks-w50-milk-powder",
+      "source_keys": [
+        "milk"
+      ],
+      "image": "images/milk-powder.png",
+      "title": "How to spot skimmed milk powder on a Japanese snack label",
+      "description": "Practice reading 脱脂粉乳, the Japanese term for skimmed milk powder. A short label quiz for vegan travelers choosing snacks in Japan. Look for the whole word, then check the rest of the ingredient list.",
+      "alt": "A practice ingredient list reads 小麦粉、砂糖、脱脂粉乳: wheat flour, sugar, skimmed milk powder. 脱脂粉乳 is made from milk. If it appears, choose another snack for a vegan diet. If absent, check the other ingredients.",
+      "artwork": {
+        "key": "Vegan · Word quiz",
+        "heading": "Can you spot milk\non this snack label?",
+        "tag": "PRACTICE INGREDIENT LIST",
+        "phrase": "小麦粉、砂糖、脱脂粉乳",
+        "translation": "Wheat flour, sugar, skimmed milk powder.",
+        "k1": "THE WORD TO KEEP",
+        "v1": "脱脂粉乳 means skimmed milk powder. It is made from milk.",
+        "k2": "AT THE SHELF",
+        "v2": "For a vegan diet, choose another snack if this is listed. If it’s absent, read the other ingredients."
+      }
+    },
+    {
+      "id": "halal-sauce",
+      "source_item": "ks-w50-halal-sauce",
+      "source_keys": [
+        "halal"
+      ],
+      "image": "images/halal-sauce.png",
+      "title": "A Japanese phrase to ask what halal certification covers",
+      "description": "A halal-friendly sign is a starting point. Show this Japanese question to ask whether the certificate covers the dish you are ordering, including its sauce. Keep it for a café or food-counter visit.",
+      "alt": "Practice phrase: この料理はハラール認証の対象ですか？ This asks whether halal certification covers this dish. Point to the meal, check the sauce, and ask for the certifier’s details. If the scope is unclear, choose an option you can verify.",
+      "artwork": {
+        "key": "Halal · At the counter",
+        "heading": "Does the certificate\ncover my meal?",
+        "tag": "SHOW THIS QUESTION",
+        "phrase": "この料理はハラール認証の\n対象ですか？",
+        "translation": "Does the halal certification cover this dish?",
+        "k1": "POINT TO THE DISH",
+        "v1": "A café sign says “halal-friendly.” Ask whether certification covers this meal, including its sauce.",
+        "k2": "IF THE SCOPE IS UNCLEAR",
+        "v2": "Ask for the certifier’s details. If certification matters to you, choose an option you can verify."
+      }
+    },
+    {
+      "id": "per-pack",
+      "source_item": "ks-w50-per-pack",
+      "source_keys": [
+        "unit"
+      ],
+      "image": "images/per-pack.png",
+      "title": "Japanese nutrition labels: per package or per 100 grams?",
+      "description": "Learn to read 当たり, meaning “per,” before comparing nutrition panels in Japan. Try the 50 g bag example and see how 100g当たり differs from 1包装当たり.",
+      "alt": "Nutrition-label exercise. 100g当たり means per 100 grams. 1包装当たり means per package. A practice bag weighs 50 g and lists 400 kcal per 100 g. The whole bag contains 200 kcal. Check the unit and weight on real labels.",
+      "artwork": {
+        "key": "Label reading · Shopping",
+        "heading": "Is 400 kcal for\nthe whole bag?",
+        "tag": "READ THE UNIT FIRST",
+        "phrase": "100g当たり  /  1包装当たり",
+        "translation": "Per 100 grams  /  per package",
+        "k1": "TRY IT ON A PRACTICE BAG",
+        "v1": "The label says 400 kcal per 100 g. The whole bag weighs 50 g.",
+        "k2": "CHECK YOUR ANSWER",
+        "v2": "400 × 50 ÷ 100 = 200 kcal in this bag. Use the unit and weight on the actual pack before comparing."
+      }
+    },
+    {
+      "id": "gf-fryer",
+      "source_item": "ks-w50-gf-fryer",
+      "source_keys": [
+        "gf",
+        "oil"
+      ],
+      "image": "images/gf-fryer.png",
+      "title": "A Japanese phrase for asking about shared frying oil",
+      "description": "At a hot-food counter in Japan, check ingredients and preparation separately. Use this Japanese question to ask about oil shared with wheat-containing foods. The answer about the fryer is one part of your decision.",
+      "alt": "The card asks 小麦を使ったものと同じ油で揚げていますか？ Is it fried in the same oil as foods that contain wheat? Wheat, barley and rye contain gluten. Check ingredients including the coating, then check the oil. If either is unclear, choose another option.",
+      "artwork": {
+        "key": "Gluten-free · Hot-food counter",
+        "heading": "Ask about the food.\nThen ask about the oil.",
+        "tag": "SHOW THIS QUESTION",
+        "phrase": "小麦を使ったものと同じ油で\n揚げていますか？",
+        "translation": "Is it fried in the same oil as foods that contain wheat?",
+        "k1": "FIRST, CHECK THE INGREDIENTS",
+        "v1": "Wheat, barley and rye contain gluten. Check the coating too.",
+        "k2": "THEN, CHECK PREPARATION",
+        "v2": "Shared oil can transfer gluten. If the ingredients or preparation are unclear, choose another option."
+      }
+    },
+    {
+      "id": "ishiru",
+      "source_item": "ks-w50-ishiru",
+      "source_keys": [
+        "ishiru"
+      ],
+      "image": "images/ishiru.png",
+      "title": "Eating vegan in Noto: ask about ishiru in the sauce",
+      "description": "Learn いしる, a traditional seafood seasoning from Noto. This travel phrase helps you ask about the sauce on a particular dish. Squid and sardines are examples; the source varies by maker.",
+      "alt": "Travel phrase for Noto: このたれには、いしるを使っていますか？ Is ishiru used in this sauce? Traditional ishiru uses seafood such as squid or sardines. For a vegan meal, choose another dish if the sauce contains it, and check the other ingredients.",
+      "artwork": {
+        "key": "Vegan · A taste of Noto",
+        "heading": "One local word\nto ask about in Noto",
+        "tag": "SHOW THIS QUESTION",
+        "phrase": "このたれには、いしるを\n使っていますか？",
+        "translation": "Is ishiru used in this sauce?",
+        "k1": "WHAT IS いしる?",
+        "v1": "Traditional ishiru is a seafood seasoning. Makers may use squid or fish such as sardines.",
+        "k2": "WHEN YOU ORDER",
+        "v2": "Point to the sauce. For a vegan meal, choose another dish if it contains traditional ishiru. Check the other ingredients too."
+      }
+    }
+  ]
+}
