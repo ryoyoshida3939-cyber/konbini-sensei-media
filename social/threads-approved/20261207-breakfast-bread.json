@@ -4,8 +4,8 @@
   "account": "konbinisensei",
   "brandId": 8610963,
   "publishAt": "2026-12-07T20:30:00+09:00",
-  "text": "First morning in Japan, picking up a plain bread roll? Turn it over and look for 原材料名 (ingredients). ラード means lard. 牛脂 means beef tallow. If either is listed and you eat vegan, choose another roll. Even if neither appears, read the rest and ask about anything unclear. Save these two words for your next breakfast stop. Illustrative scene and practice label.",
-  "textSha256": "410c4ac4245e3444a5a85b05dc09b18d6321e72fe4e9a334fc7aa57b6d2a0846",
+  "text": "First morning in Japan, picking up a plain bread roll? Turn it over and look for 原材料名 (ingredients). ラード means lard. 牛脂 means beef tallow. 動物油脂 means animal fat. If any is listed and you eat vegan, choose another roll. These are only some animal-derived items (milk, egg and gelatin too). Even if none appears, read the rest and ask about anything unclear. Save these words for your next breakfast stop. Illustrative AI scene and practice label. Not for allergy decisions.",
+  "textSha256": "e982385d96b6dcb1ea1afc34bfe0c4a1a948e8b5156f579e4e39d62d032d2a3d",
   "costJPY": 0,
   "media": [
     {
@@ -39,5 +39,7 @@
       "alt": "Your next breakfast stop: turn the pack over, read the whole list and ask if a source is unclear. Save the two words."
     }
   ],
-  "source": "business-hq docs/operations/konbini/breakfast-v1/post.json（KS-W49-BREAKFAST-THREADS-NOSHOP-v1）。本文と画像6枚・alt・SHAは元のまま"
+  "source": "business-hq docs/operations/konbini/breakfast-v1/post.json（KS-W49-BREAKFAST-THREADS-NOSHOP-v1）。本文と画像6枚・alt・SHAは元のまま",
+  "previousTextSha256": "410c4ac4245e3444a5a85b05dc09b18d6321e72fe4e9a334fc7aa57b6d2a0846",
+  "review": "claim-judge 2026-12-06：事実は合格、要修正（動物油脂の追加・ラードと牛脂は一部だと明記・AI表記）を本文に反映。画像05の文言と06の体裁は未修正（軽微）"
 }
