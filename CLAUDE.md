@@ -4,7 +4,7 @@
 
 吉田さんへの報告は日本語で、短く、確認してほしい点を先に書く。
 
-1. **承認＝吉田さんがPRを main にマージすること。** Threads・Pinterestの投稿は `social/threads-approved/<id>.json`・`social/pinterest-approved/<id>.json` を必ずPRで出す。Claudeは承認PRを自分でマージしない。例外は吉田さんがチャットで明示的に「マージして」と指示したときだけで、指示文と日時をPRにコメントしてから代行する。手順はスキル `approval-pr`
+1. **承認＝吉田さんがClaudeのチャットでOKを出すこと**（2026-12-06 吉田さん）。週の分は火曜の承認会で、もしも日本・BRAND RIOTのあとに、企画ごとに英文本文・日本語の要約・画像を見せる。修正する企画は吉田さんが名前を挙げ、挙がらなかった企画は承認。進め方は business-hq のスキル `approval-meeting`。Threads・Pinterestの投稿は `social/threads-approved/<id>.json`・`social/pinterest-approved/<id>.json` を承認PRで用意し、チャットの承認を受けたらClaudeが返信の全文と日時をPRにコメントし、承認した企画だけを残してマージする。チャットで承認されていない投稿はマージ・予約しない。LifeOSのサイトやPR画面では承認を取らない。手順はスキル `approval-pr`
 2. **投稿経路は1つずつ。** Threads・Pinterest＝Metricool（ブランド Konbinisensei、ID 8610963）。旧LifeOSの配信アダプター・本人実行許可・署名は使わない
 3. **実行担当はこの事業のClaude 1つ。** COO・Work A〜D・Muse経由の中継はしない
 4. **鍵（Secrets）の値はAIが作らない。** 必要なときは吉田さんに画面と1操作だけを示す
